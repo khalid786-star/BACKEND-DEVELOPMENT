@@ -1,29 +1,37 @@
-﻿# Backend Development
+﻿# Backend Development Practicals
 
-Server-side programming practice organized by language and runtime across Java, Python, PHP, Node.js, Express.js, and Web Servers.
+Server-side programming practicals organized by language, featuring Diploma CSE PHP programs alongside preserved starter examples.
 
-## What Works Right Now
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-- `JAVA PROGRAMMING/01-Java-Basics/GradeCalculator.java` — Loops over an integer array of marks to print total and average score.
-- `PYTHON DEVELOPMENT/01-Python-Basics/student_marks.py` — Calculates total and rounded average marks from a Python list.
-- `Node.js/read-students.js` — Iterates through student records using Node.js with zero external dependencies.
-- `PHP/` — Simple diploma practicals directly in `PHP/` (`HelloWorld.php`, `Addition.php`, `EvenOrOdd.php`, `Factorial.php`, `BasicFunctions.php`) plus preserved `PHP/PHP-Form-Handling/contact_handler.php`.
-- `Express.js/` & `Web-Servers/` — Existing folders preserved untouched.
+## Languages
 
-## Requirements & Running Code
+- PHP
+- Java *(preserved starter)*
+- Python *(preserved starter)*
+- JavaScript *(preserved starter: `Node.js/read-students.js`)*
 
-- **Java (`JDK` installed):**
-  ```bash
-  javac "JAVA PROGRAMMING/01-Java-Basics/GradeCalculator.java"
-  java -cp "JAVA PROGRAMMING/01-Java-Basics" GradeCalculator
-  ```
-- **Python 3:**
-  ```bash
-  python "PYTHON DEVELOPMENT/01-Python-Basics/student_marks.py"
-  ```
-- **PHP:** Run scripts under `PHP/` behind a local PHP server (`php -S localhost:8000`) or XAMPP `htdocs`.
+## Topics & Subtopics
 
-## Notes
+**PHP**
+- Hello World (`PHP/HelloWorld.php`)
+- Addition (`PHP/Addition.php`)
+- Even or Odd (`PHP/EvenOrOdd.php`)
+- Factorial (`PHP/Factorial.php`)
+- Functions (`PHP/BasicFunctions.php`)
+- Form Handling (`PHP/PHP-Form-Handling/contact_handler.php`)
 
-- `PHP/` holds simple Diploma CSE practical programs directly in the main folder while keeping existing `PHP/` topic subfolders intact.
-- Other existing directories (`JAVA PROGRAMMING/`, `PYTHON DEVELOPMENT/`, `Node.js/`, `Express.js/`, `Web-Servers/`) remain untouched in their original state.
+**Java**
+- Java Basics (`JAVA PROGRAMMING/01-Java-Basics/GradeCalculator.java`)
+
+**Python**
+- Python Basics (`PYTHON DEVELOPMENT/01-Python-Basics/student_marks.py`)
+
+## How to Run
+
+1. Clone or download the repository.
+2. Open the required language folder (`PHP/`, `JAVA PROGRAMMING/`, or `PYTHON DEVELOPMENT/`).
+3. For PHP programs, run them through a local PHP environment (`php -S localhost:8000` or XAMPP `htdocs`) and open the local server URL.
+4. Run `GradeCalculator.java` using `javac` and `java`, or `student_marks.py` using Python 3.
