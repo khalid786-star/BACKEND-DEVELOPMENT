@@ -1,6 +1,6 @@
 ﻿# Backend Development Practicals
 
-Server-side programming practicals organized by language, featuring Diploma CSE PHP programs alongside preserved starter examples.
+Server-side programming practicals organized across existing topic folders, covering Diploma CSE PHP modules alongside preserved starter files.
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -15,23 +15,20 @@ Server-side programming practicals organized by language, featuring Diploma CSE 
 
 ## Topics & Subtopics
 
-**PHP**
-- Hello World (`PHP/HelloWorld.php`)
-- Addition (`PHP/Addition.php`)
-- Even or Odd (`PHP/EvenOrOdd.php`)
-- Factorial (`PHP/Factorial.php`)
-- Functions (`PHP/BasicFunctions.php`)
-- Form Handling (`PHP/PHP-Form-Handling/contact_handler.php`)
+**PHP** (`PHP/`)
+- Basics & Syntax: `Executing-PHP-Documents/`, `Accessing-PHP-Through-Web-Servers/`, `Combining-HTML-and-PHP/`, `PHP-Syntax/`, `PHP-Variables/`, `PHP-Constants/`, `PHP-Data-Types/`
+- Programs & Strings: `PHP/Addition.php`, `PHP/EvenOrOdd.php`, `PHP/Factorial.php`, `PHP/BasicFunctions.php`, `String-Manipulation-Functions/`
+- Arrays: `PHP-Arrays/` (`Indexed-Arrays/`, `Associative-Arrays/`, `Multidimensional-Arrays/`)
+- Forms & State: `PHP-Form-Handling/` (`HTML-Form-Integration/`, `GET-Method/`, `POST-Method/`, `04-/`, `05-`), `Query-Strings/`, `Cookies/`, `Sessions/`
+- Database Integration: `PHP-and-MySQL/` (`Database-Connection/`, `Inserting-Records/`, `Retrieving-Records/`, `Updating-Records/`, `Deleting-Records/`, `CRUD-Application/`)
 
-**Java**
+**Java & Python Starters**
 - Java Basics (`JAVA PROGRAMMING/01-Java-Basics/GradeCalculator.java`)
-
-**Python**
 - Python Basics (`PYTHON DEVELOPMENT/01-Python-Basics/student_marks.py`)
 
 ## How to Run
 
 1. Clone or download the repository.
-2. Open the required language folder (`PHP/`, `JAVA PROGRAMMING/`, or `PYTHON DEVELOPMENT/`).
-3. For PHP programs, run them through a local PHP environment (`php -S localhost:8000` or XAMPP `htdocs`) and open the local server URL.
-4. Run `GradeCalculator.java` using `javac` and `java`, or `student_marks.py` using Python 3.
+2. Open the required topic folder under `PHP/`.
+3. Run PHP practicals behind a local PHP server (`php -S localhost:8000` or XAMPP `htdocs`) and open the local server URL.
+4. Run `GradeCalculator.java` with `javac`/`java` or `student_marks.py` with Python 3.
