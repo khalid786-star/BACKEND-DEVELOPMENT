@@ -7,8 +7,8 @@ Server-side programming practice organized by language and runtime across Java, 
 - `JAVA PROGRAMMING/01-Java-Basics/GradeCalculator.java` — Loops over an integer array of marks to print total and average score.
 - `PYTHON DEVELOPMENT/01-Python-Basics/student_marks.py` — Calculates total and rounded average marks from a Python list.
 - `Node.js/read-students.js` — Iterates through student records using Node.js with zero external dependencies.
-- `PHP/PHP-Form-Handling/contact_handler.php` — Validates `POST` input fields and escapes output using `htmlspecialchars`.
-- `Express.js/` & `Web-Servers/` — Placeholders for REST server and Apache/IIS configuration notes.
+- `PHP/` — 28 topic folders covering PHP basics, variables, operators, control statements, loops, arrays, functions, form handling (`contact_handler.php` preserved), `GET`/`POST`, cookies, sessions, file operations, and MySQLi examples.
+- `Express.js/` & `Web-Servers/` — Existing folders preserved untouched.
 
 ## Requirements & Running Code
 
@@ -21,13 +21,9 @@ Server-side programming practice organized by language and runtime across Java, 
   ```bash
   python "PYTHON DEVELOPMENT/01-Python-Basics/student_marks.py"
   ```
-- **Node.js:**
-  ```bash
-  node Node.js/read-students.js
-  ```
-- **PHP:** Run `PHP/PHP-Form-Handling/contact_handler.php` behind a local PHP server (`php -S localhost:8000`) or XAMPP `htdocs`.
+- **PHP:** Run `PHP/` scripts behind a local PHP server (`php -S localhost:8000`) or XAMPP `htdocs`.
 
-## Current Limitations & Planned Work
+## Notes
 
-- Only starter programs are populated so far; remaining topic folders in `JAVA PROGRAMMING/`, `PHP/`, `PYTHON DEVELOPMENT/`, and `Express.js/` contain `.gitkeep` markers for upcoming exercises.
-- Planned next work includes Express.js CRUD routes and PHP/MySQL end-to-end form handling.
+- All 28 topic subfolders under `PHP/` now contain standalone diploma-level `.php` examples with input escaping (`htmlspecialchars`) and prepared statements (`mysqli_prepare`) where applicable.
+- Other existing directories (`JAVA PROGRAMMING/`, `PYTHON DEVELOPMENT/`, `Node.js/`, `Express.js/`, `Web-Servers/`) remain untouched in their original state.
