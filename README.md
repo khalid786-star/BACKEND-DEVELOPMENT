@@ -6,6 +6,8 @@ Server-side programming practicals organized across existing topic folders, cove
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
+**Contents:** [Languages](#languages) · [Topics & Subtopics](#topics--subtopics) · [How to Run](#how-to-run)
+
 ## Languages
 
 - PHP
@@ -22,9 +24,9 @@ Server-side programming practicals organized across existing topic folders, cove
 - Forms & State: `PHP-Form-Handling/` (`HTML-Form-Integration/`, `GET-Method/`, `POST-Method/`, `04-/`, `05-`), `Query-Strings/`, `Cookies/`, `Sessions/`
 - Database Integration: `PHP-and-MySQL/` (`Database-Connection/`, `Inserting-Records/`, `Retrieving-Records/`, `Updating-Records/`, `Deleting-Records/`, `CRUD-Application/`)
 
-**Java & Python Starters**
-- Java Basics (`JAVA PROGRAMMING/01-Java-Basics/GradeCalculator.java`)
-- Python Basics (`PYTHON DEVELOPMENT/01-Python-Basics/student_marks.py`)
+**Java & Python Topic Folders**
+- Java (`JAVA PROGRAMMING/` — starter practical: `JAVA PROGRAMMING/01-Java-Basics/GradeCalculator.java`)
+- Python (`PYTHON DEVELOPMENT/` — starter practical: `PYTHON DEVELOPMENT/01-Python-Basics/student_marks.py`)
 
 ## How to Run
 
